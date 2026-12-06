@@ -16,6 +16,7 @@ import { GithubIcon, InstagramIcon, LinkedinIcon, TwitterIcon } from './componen
 import { PixelBorder } from './components/PixelBorder';
 import { PixelWordmarkFooter } from './components/PixelWordmarkFooter';
 import { Tilt3D } from './components/Tilt3D';
+import { assetUrl } from './utils/assetUrl';
 
 const ThreeBackdrop = lazy(() =>
   import('./components/ThreeBackdrop').then((m) => ({ default: m.ThreeBackdrop }))
@@ -57,7 +58,7 @@ export function App() {
       case 'founder':
         return (
           <img
-            src="/hero_avatar.png"
+            src={assetUrl('/hero_avatar.png')}
             alt="pr4xh4r"
             className="w-full h-full object-cover object-top scale-110 select-none"
           />
@@ -132,7 +133,7 @@ export function App() {
             <div className="relative z-10 flex flex-col items-center">
               <div className="w-24 h-24 rounded-none overflow-hidden border-2 border-[var(--accent-border)] bg-[var(--bg-elevated)] shadow-md mb-4 flex items-center justify-center p-4">
                 <img
-                  src="/logos/buildx.svg"
+                  src={assetUrl('/logos/buildx.svg')}
                   alt={brand.name}
                   className="w-full h-full object-contain select-none"
                 />
